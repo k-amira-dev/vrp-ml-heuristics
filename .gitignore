@@ -1,0 +1,7 @@
+Instances/
+Solutions/
+vrp_evaluator/
+evaluator.py
+__pycache__/
+/results_*.csv
+.env
